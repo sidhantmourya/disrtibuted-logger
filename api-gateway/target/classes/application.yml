@@ -1,0 +1,23 @@
+server:
+  port: 9080
+
+spring:
+  application:
+    name: api-gateway
+  threads:
+    virtual:
+      enabled: true
+  cloud:
+    gateway:
+      routes:
+        - id: order-service
+          uri: http://order-service:9081
+          predicates:
+            - Path=/order/**
+
+logging:
+  file:
+    name: logs/api-gateway.json
+  level:
+    com.example: DEBUG
+    org.springframework.cloud.gateway: INFO

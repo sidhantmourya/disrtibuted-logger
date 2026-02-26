@@ -1,0 +1,15 @@
+server:
+  port: 9081
+
+spring:
+  application:
+    name: order-service
+  threads:
+    virtual:
+      enabled: true
+
+logging:
+  file:
+    name: logs/order-service.json
+  level:
+    com.example: DEBUG

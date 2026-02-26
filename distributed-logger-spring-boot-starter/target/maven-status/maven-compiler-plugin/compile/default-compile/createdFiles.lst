@@ -1,0 +1,5 @@
+com\example\logging\starter\LoggingAutoConfiguration$ReactiveLoggingConfiguration.class
+com\example\logging\starter\ReactiveCorrelationIdFilter.class
+com\example\logging\starter\LoggingAutoConfiguration$ServletLoggingConfiguration.class
+com\example\logging\starter\CorrelationIdFilter.class
+com\example\logging\starter\LoggingAutoConfiguration.class
